@@ -1,6 +1,6 @@
 {
-  "version": "2.6.3",
-  "versionCode": 18,
-  "url": "https://aka.doubaocdn.com/s/BVGosxfsd6",
-  "notes": "标签面板编辑重做：长按拖动排序、名字和子项原地改；长按左侧折叠不再误选、折叠区选不到；设置里开关示意图换成真实界面「关/开」截图"
+  "version": "2.6.4",
+  "versionCode": 19,
+  "url": "https://aka.doubaocdn.com/s/H0tIetxn5Q",
+  "notes": "折叠改成每天各折各的（默认），设置里可开启「所有日子沿用同一个折叠」；修好上下相邻小时折不了的问题；未来日子可直接点空白选中时间、点标签安排，自动建当天独立计划"
 }
