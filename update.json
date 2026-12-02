@@ -1,1 +1,6 @@
-{"version":"2.6.2","versionCode":17,"url":"https://aka.doubaocdn.com/s/qXeYE8ukST","notes":"现在标记拆成三个独立开关；开关下加示意图；标签面板可编辑（排序/删除/改色）；折叠时段可自定义且能展开；长按左侧时间轴可折叠该小时；小组件拉高不再留白"}
+{
+  "version": "2.6.3",
+  "versionCode": 18,
+  "url": "https://aka.doubaocdn.com/s/BVGosxfsd6",
+  "notes": "标签面板编辑重做：长按拖动排序、名字和子项原地改；长按左侧折叠不再误选、折叠区选不到；设置里开关示意图换成真实界面「关/开」截图"
+}
